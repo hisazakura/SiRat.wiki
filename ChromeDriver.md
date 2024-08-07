@@ -1,0 +1,5 @@
+ChromeDriver adalah sebuah program khusus yang berfungsi sebagai jembatan antara Selenium WebDriver dan browser Google Chrome. Sederhananya, ChromeDriver memungkinkan aplikasi untuk mengontrol Chrome secara otomatis melalui kode program. Chrome sendiri digunakan untuk me-render dokumen HTML dan mengekspornya menjadi PDF yang bisa di-print.
+
+Dalam aplikasi SiRat, ChromeDriver adalah sebuah jendela tambahan yang digunakan untuk mengatur Chrome tanpa harus membuka Chrome. Jendela ini didesain untuk tampil dan tidak disembunyikan sebagai pengaman apabila ChromeDriver gagal untuk berhenti berjalan secara otomatis sehingga harus ditutup secara manual.
+
+ChromeDriver hanya digunakan untuk mengonversi HTML menjadi PDF, namun tanpa ChromeDriver setidaknya fitur ekspor PDF dan preview rapor tidak dapat berjalan sehingga sangat disarankan untuk ChromeDriver tetap berjalan.
