@@ -14,6 +14,7 @@ Jika dalam spreadsheet terdapat sheet bernama `Identitas Santri` dengan tabel se
 | **Nama**      | **Tempat Tanggal Lahir** | **Jenis Kelamin** | **Agama** | **Alamat**                     |
 | ------------- | ------------------------ | ----------------- | --------- | ------------------------------ |
 | Rehan Saputra | Pati, 26 Desember 2004   | Laki-Laki         | Islam     | Jl. Sitimulyo No.78, Sitimulyo |
+
 Maka:
 - Variabel `{"Identitas Santri"."Nama"[0]}` akan diubah menjadi `Rehan Saputra`
 - Variabel `{"Identitas Santri"."Jenis Kelamin"[0]}` akan diubah menjadi `Laki-Laki`.
@@ -36,6 +37,7 @@ Misalnya, dalam spreadsheet terdapat sheet bernama `Muatan Unggulan 1` dengan ta
 |---|---|---|
 |Bahasa Arab|70|92|
 |Praktik Wudhu|70|92|
+
 Maka, penggunaan fungsi dalam format dapat dilakukan sebagai berikut:
 - Variabel `{GRADE("Muatan Unggulan 1"."Nilai"[0])}` akan mengubah nilai menjadi `A`.
 - Variabel `{EQ("Muatan Unggulan 1"."Nilai"[0],92,Lulus,Tidak Lulus)}` akan mengubah nilai menjadi `Lulus`.
