@@ -39,7 +39,7 @@ SiRat merupakan aplikasi pembuat rapor TPQ otomatis dengan format yang dapat diu
 2. Pilih rapor pada daftar santri
 3. Buka folder instalasi tanpa menutup SiRat
 4. Buka folder `format`
-5. Pada folder `format`, cari nama rapor yang ingin di-print
+5. Pada folder `format`, cari nama rapor yang ingin di-print (biasanya diawali ~$)
 6. Buka file tersebut menggunakan aplikasi browser yang dimiliki (seperti Chrome, Firefox, atau Microsoft Edge)
 7. Print laman tersebut menggunakan browser
 # Menambah atau Mengubah Template
@@ -50,3 +50,11 @@ Template adalah file spreadsheet awal yang digunakan saat membuat rapor. Templat
 Format adalah file HTML yang akan mengambil data dari spreadsheet untuk digunakan sebagai bentuk utama rapor. Format ini biasanya berisi variabel yang nantinya diisi dengan data dari spreadsheet. Lihat [[Cara Kerja Aplikasi Ini]].
 1. Pada folder instalasi, buka folder `format`
 2. Buka file HTML format yang ingin diubah atau buat file HTML baru jika ingin menambahkan
+# Mengubah Rapor Jadi
+Rapor yang sudah diekspor menjadi PDF akan sulit diubah, namun jika Anda ingin merubah rapor khusus satu santri terdapat cara alternatif yaitu dengan mengubah data dari HTML yang dibuat sebelum konversi menjadi PDF.
+1. Buka aplikasi SiRat
+2. Pilih rapor pada daftar santri
+3. Buka folder instalasi tanpa menutup SiRat
+4. Buka folder `format`
+5. Pada folder `format`, cari nama rapor yang ingin diubah (biasanya diawali ~$)
+6. Ubah rapor kemudian print menggunakan browser
